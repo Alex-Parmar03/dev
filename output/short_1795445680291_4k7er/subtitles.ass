@@ -1,0 +1,24 @@
+[Script Info]
+Title: ToonShorts Studio Professional Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ShortsDefault,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1,2,40,40,190,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.00,ShortsDefault,,0,0,0,,What happens when a {\c&H00D7FF&}clever{\c&HFFFFFF&}\Nmonkey and a {\c&H00D7FF&}hungry{\c&HFFFFFF&} little
+Dialogue: 0,0:00:03.00,0:00:06.00,ShortsDefault,,0,0,0,,{\c&H00D7FF&}rabbit{\c&HFFFFFF&} team up in the wild\Nforest?
+Dialogue: 0,0:00:06.00,0:00:09.00,ShortsDefault,,0,0,0,,Little Benny the {\c&H00D7FF&}rabbit{\c&HFFFFFF&} was\Nsitting all alone near his empty
+Dialogue: 0,0:00:09.00,0:00:12.00,ShortsDefault,,0,0,0,,basket, tummy rumbling with\Nhunger!
+Dialogue: 0,0:00:12.00,0:00:15.14,ShortsDefault,,0,0,0,,Spotting his sad friend, Monty\Nthe {\c&H00D7FF&}monkey{\c&HFFFFFF&} swung down: "Cheer up
+Dialogue: 0,0:00:15.14,0:00:18.29,ShortsDefault,,0,0,0,,Benny, we're going on a {\c&H00D7FF&}food{\c&HFFFFFF&}\Nhunt {\c&H00D7FF&}together{\c&HFFFFFF&}!"
+Dialogue: 0,0:00:18.29,0:00:21.29,ShortsDefault,,0,0,0,,Through the tall jungle trees\Nand over the sparkling river,
+Dialogue: 0,0:00:21.29,0:00:24.29,ShortsDefault,,0,0,0,,the two {\c&H00D7FF&}friends{\c&HFFFFFF&} searched high\Nand low!
+Dialogue: 0,0:00:24.29,0:00:27.53,ShortsDefault,,0,0,0,,Jackpot! They discovered a\Nsecret grove of sweet, juicy
+Dialogue: 0,0:00:27.53,0:00:30.76,ShortsDefault,,0,0,0,,{\c&H00D7FF&}berries{\c&HFFFFFF&} and shared a feast\Ntogether as best {\c&H00D7FF&}friends{\c&HFFFFFF&}!

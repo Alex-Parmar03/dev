@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>TOONSHORTS STUDIO</title>
+  <link rel="stylesheet" href="/movie.css">
+</head>
+<body>
+  <main class="studio-shell">
+    <header class="brand-row">
+      <div class="brand-mark" aria-hidden="true">T</div>
+      <div>
+        <p class="eyebrow">LOCAL ANIMATION STUDIO</p>
+        <h1>TOONSHORTS <span>STUDIO</span></h1>
+      </div>
+    </header>
+
+    <section class="movie-card" aria-labelledby="page-title">
+      <div class="card-heading">
+        <p class="eyebrow">YOUR STORY, BROUGHT TO LIFE</p>
+        <h2 id="page-title">Create a 3D cartoon movie</h2>
+        <p class="intro">Paste your complete story or a story idea. The studio builds original, stylized 3D characters and scenes locally, then adds narration and music.</p>
+      </div>
+
+      <form id="movieForm">
+        <label for="storyInput">ADD STORY</label>
+        <textarea id="storyInput" name="story" rows="8" maxlength="12000" required
+          placeholder="A little monkey finds a hungry rabbit in a beautiful jungle. The monkey decides to help him. Together they search for food, face a funny adventure and finally share delicious fruits."></textarea>
+        <div class="input-note"><span>A story idea or complete story is fine. Name a character such as monkey, rabbit, fox, bear, lion, elephant, bird, boy, or girl.</span><span id="characterCount">0 / 12,000</span></div>
+        <button id="submitButton" class="primary-button" type="submit" disabled>
+          <span class="button-icon" aria-hidden="true">✦</span>
+          <span>CHECKING LOCAL RENDERER…</span>
+        </button>
+      </form>
+
+      <div id="rendererStatus" class="renderer-status" role="status">Checking local 3D renderer and available memory…</div>
+
+      <section id="progressPanel" class="progress-panel" aria-live="polite" hidden>
+        <div class="progress-heading">
+          <span id="progressLabel">Preparing your movie…</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        <p id="progressDescription" class="progress-description">Waiting for the local production queue.</p>
+      </section>
+
+      <div id="errorPanel" class="error-panel" role="alert" hidden></div>
+
+      <section id="movieResult" class="movie-result" hidden>
+        <video id="moviePlayer" controls playsinline preload="metadata"></video>
+        <a id="downloadButton" class="download-button" href="#" download hidden>
+          DOWNLOAD MY CARTOON MOVIE
+        </a>
+        <p id="movieDetails" class="movie-details"></p>
+      </section>
+
+      <p class="quality-note">Procedural 3D artwork is rendered locally with Blender. It is an original stylized low-poly approach—not AI-generated imagery or a claim of studio-grade character rigs. Rendering pauses when free RAM is below the safety limit.</p>
+    </section>
+
+    <footer>YOUR STORY STAYS ON THIS PC · NO PAID APIs OR SUBSCRIPTIONS</footer>
+  </main>
+  <script src="/js/movie-app.js"></script>
+</body>
+</html>

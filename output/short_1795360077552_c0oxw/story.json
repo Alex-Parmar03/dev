@@ -1,0 +1,30 @@
+{
+  "title": "A little monkey helps a poor rabbit find food in the jungle. - Cartoon Fun!",
+  "language": "en",
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "characterMood": "curious",
+      "visualDescription": "Bright sunny cartoon meadow. Little Monty the cheeky monkey is wandering around looking for A little monkey helps a poor rabbit find food in the jungle..",
+      "narration": "One bright and sunny morning, Monty the curious monkey spotted something extraordinary right under the golden tree!"
+    },
+    {
+      "sceneNumber": 2,
+      "characterMood": "shocked",
+      "visualDescription": "Whimsical animated cartoon jungle. The magical object sparkles with rainbow glitter and begins to levitate.",
+      "narration": "When he touched it, the object burst into a rainbow of glowing sparkles and began to float in mid-air!"
+    },
+    {
+      "sceneNumber": 3,
+      "characterMood": "running",
+      "visualDescription": "Hilarious cartoon chase through the jungle with comedy speed dust and wide eyes.",
+      "narration": "Monty zoomed after it as fast as his little feet could carry him, dodging bouncy mushrooms and giggling parrots!"
+    },
+    {
+      "sceneNumber": 4,
+      "characterMood": "celebrating",
+      "visualDescription": "Joyful party at sunset on a cartoon hilltop. Monty and all his friendly cartoon pals sharing fruit and dancing.",
+      "narration": "In the end, everyone shared the magical treat together. Because the best adventures are always with friends!"
+    }
+  ]
+}

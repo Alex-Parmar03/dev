@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToonShorts Studio Pro – Cinematic Storybook Video Engine</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar navbar-expand-lg border-bottom border-secondary-subtle sticky-top bg-body-tertiary">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#">
+        <span class="studio-logo-badge"><i class="bi bi-camera-reels-fill"></i></span>
+        <span class="brand-title">TOON<span class="text-warning">SHORTS</span> <span class="badge bg-warning text-dark fs-8">PRO</span></span>
+      </a>
+
+      <!-- Navigation Tabs -->
+      <ul class="nav nav-pills ms-4 d-none d-md-flex" id="studioTabs" role="tablist">
+        <li class="nav-item">
+          <button class="nav-link active" id="create-tab" data-bs-toggle="pill" data-bs-target="#tab-create" type="button">
+            <i class="bi bi-plus-circle me-1"></i> Create Video
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" id="editor-tab" data-bs-toggle="pill" data-bs-target="#tab-editor" type="button">
+            <i class="bi bi-file-earmark-richtext me-1"></i> Story & Scene Editor
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" id="history-tab" data-bs-toggle="pill" data-bs-target="#tab-history" type="button" onclick="loadProductionHistory()">
+            <i class="bi bi-clock-history me-1"></i> Production History
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" id="image-settings-tab" data-bs-toggle="pill" data-bs-target="#tab-image-settings" type="button">
+            <i class="bi bi-sliders me-1"></i> Image Settings
+          </button>
+        </li>
+      </ul>
+
+      <!-- Live Hardware & Engine Pills -->
+      <div class="d-flex align-items-center gap-2 ms-auto">
+        <div class="engine-pill" id="ramPill">
+          <i class="bi bi-memory text-info"></i>
+          <span>RAM: <strong id="ramStat">Checking...</strong></span>
+        </div>
+        <div class="engine-pill" id="ollamaPill">
+          <i class="bi bi-robot text-warning"></i>
+          <span>Ollama: <strong id="ollamaStat">Detecting...</strong></span>
+        </div>
+        <div class="engine-pill" id="imagePill">
+          <i class="bi bi-image text-warning"></i>
+          <span>Illustrations: <strong id="imageStat">Checking...</strong></span>
+        </div>
+        <div class="engine-pill" id="piperPill">
+          <i class="bi bi-mic-fill text-success"></i>
+          <span>Piper TTS: <strong id="piperStat">Active</strong></span>
+        </div>
+        <div class="engine-pill" id="ffmpegPill">
+          <i class="bi bi-film text-primary"></i>
+          <span>FFmpeg: <strong id="ffmpegStat">Ready</strong></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="container-fluid px-4 py-4">
+    
+    <div class="tab-content" id="studioTabContent">
+      
+      <!-- TAB 1: CREATE VIDEO & LIVE WORKSPACE -->
+      <div class="tab-pane fade show active" id="tab-create" role="tabpanel">
+        <div class="row g-4">
+
+          <!-- SECTION A: CREATE VIDEO CONTROLS -->
+          <div class="col-lg-5 col-xl-4">
+            <div class="card studio-card shadow-sm border-0">
+              <div class="card-header bg-transparent border-0 pt-3 pb-0">
+                <div class="d-flex align-items-center justify-content-between">
+                  <h5 class="card-title fw-bold mb-1">
+                    <i class="bi bi-magic text-warning me-2"></i>                    Create Storybook Short
+                  </h5>
+                  <span class="badge bg-secondary-subtle text-body-secondary">9:16 Vertical</span>
+                </div>
+                <p class="text-body-secondary small">Original illustrated scenes, cinematic motion, narration and music.</p>
+              </div>
+
+              <div class="card-body">
+                <form id="createShortForm">
+                  
+                  <!-- Topic Input -->
+                  <div class="mb-3">
+                    <label for="topicInput" class="form-label fw-semibold">Story Topic / Concept</label>
+                    <textarea 
+                      class="form-control" 
+                      id="topicInput" 
+                      rows="3" 
+                      placeholder="e.g. A clever monkey helping a hungry rabbit find food in the deep jungle" 
+                      required></textarea>
+                    
+                    <!-- Quick Topic Suggestions -->
+                    <div class="mt-2 d-flex flex-wrap gap-1">
+                      <span class="badge topic-tag" onclick="setTopic('A clever monkey helps a hungry rabbit find food in the forest')">Monkey & Rabbit</span>
+                      <span class="badge topic-tag" onclick="setTopic('Chotu and Motu enter an exciting sky kite flying race')">Chotu & Motu Race</span>
+                      <span class="badge topic-tag" onclick="setTopic('A wise little fox teaching a grumpy bear how to fish')">Fox & Bear</span>
+                      <span class="badge topic-tag" onclick="setTopic('Two best friends discover a secret tree with glowing golden mangoes')">Golden Mangoes</span>
+                    </div>
+                  </div>
+
+                  <!-- Language Selection -->
+                  <div class="mb-3">
+                    <label class="form-label fw-semibold">Narration Language</label>
+                    <div class="row g-2">
+                      <div class="col-4">
+                        <input type="radio" class="btn-check" name="language" id="langEn" value="en" checked>
+                        <label class="btn btn-outline-secondary w-100 text-center py-2" for="langEn">
+                          <div class="fw-bold">English</div>
+                          <small class="text-body-secondary">US Lessac</small>
+                        </label>
+                      </div>
+                      <div class="col-4">
+                        <input type="radio" class="btn-check" name="language" id="langHi" value="hi">
+                        <label class="btn btn-outline-secondary w-100 text-center py-2" for="langHi">
+                          <div class="fw-bold">Hindi</div>
+                          <small class="text-body-secondary">हिंदी (Pratham)</small>
+                        </label>
+                      </div>
+                      <div class="col-4">
+                        <input type="radio" class="btn-check" name="language" id="langGu" value="gu">
+                        <label class="btn btn-outline-secondary w-100 text-center py-2" for="langGu">
+                          <div class="fw-bold">Gujarati</div>
+                          <small class="text-body-secondary">ગુજરાતી</small>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Story Category & Art Style -->
+                  <div class="row g-2 mb-3">
+                    <div class="col-6">
+                      <label for="categorySelect" class="form-label fw-semibold">Category</label>
+                      <select class="form-select" id="categorySelect">
+                        <option value="fable" selected>🦊 Animal Fable</option>
+                        <option value="adventure">🚀 Forest Adventure</option>
+                        <option value="comedy">😂 Slapstick Comedy</option>
+                        <option value="moral">🌟 Moral & Wisdom</option>
+                      </select>
+                    </div>
+                    <div class="col-6">
+                      <label for="styleSelect" class="form-label fw-semibold">Illustration Style</label>
+                      <select class="form-select" id="styleSelect">
+                        <option value="cinematic_storybook" selected>Cinematic Storybook Illustration</option>
+                        <option value="indian_village">Indian Village Story Illustration</option>
+                        <option value="fantasy_adventure">Fantasy Adventure Illustration</option>
+                        <option value="emotional_storybook">Emotional Children's Storybook</option>
+                        <option value="cute_animal">Cute Animal Storybook</option>
+                        <option value="magical_forest">Magical Forest Illustration</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="imageProviderSelect" class="form-label fw-semibold">Scene Image Provider</label>
+                    <select class="form-select" id="imageProviderSelect">
+                      <option value="comfyui" selected>Local ComfyUI (requires tested model)</option>
+                      <option value="legacy_vector">Legacy vector artwork (not AI-generated)</option>
+                    </select>
+                    <div class="form-text">Local illustration generation stays disabled until ComfyUI and its model pass a hardware test. No cloud or paid image API is used.</div>
+                    <button class="btn btn-sm btn-outline-warning mt-2" type="button" onclick="openImageSettings()">
+                      <i class="bi bi-sliders me-1"></i> Open Image Settings
+                    </button>
+                  </div>
+
+                  <!-- Duration & Character Selection -->
+                  <div class="row g-2 mb-3">
+                    <div class="col-6">
+                      <label for="durationSelect" class="form-label fw-semibold">Target Duration</label>
+                      <select class="form-select" id="durationSelect">
+                        <option value="30" selected>⏱️ ~30 Seconds</option>
+                        <option value="45">⏱️ ~45 Seconds</option>
+                        <option value="60">⏳ ~60 Seconds</option>
+                        <option value="90">⏳ ~90 Seconds</option>
+                      </select>
+                    </div>
+                    <div class="col-6">
+                      <label for="characterSelect" class="form-label fw-semibold">Co-Stars</label>
+                      <select class="form-select" id="characterSelect">
+                        <option value="auto" selected>🤖 Auto from Topic</option>
+                        <option value="monkey_rabbit">🐒 Monkey & 🐰 Rabbit</option>
+                        <option value="fox_bear">🦊 Fox & 🐻 Bear</option>
+                        <option value="boy_girl">👦 Chintu & 👧 Maya</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <!-- Subtitle Toggle -->
+                  <div class="form-check form-switch mb-3">
+                    <input class="form-check-input" type="checkbox" id="subtitlesToggle" checked>
+                    <label class="form-check-label fw-semibold" for="subtitlesToggle">
+                      Burn-in elegant white captions and scene labels
+                    </label>
+                  </div>
+                  <div class="mb-3">
+                    <label for="subtitleSizeSelect" class="form-label fw-semibold">Caption size</label>
+                    <select class="form-select" id="subtitleSizeSelect">
+                      <option value="18">Compact</option>
+                      <option value="20" selected>Standard</option>
+                      <option value="22">Large</option>
+                    </select>
+                  </div>
+
+                  <!-- Safe RAM Notice -->
+                  <div class="alert alert-dark border border-secondary-subtle d-flex align-items-center gap-2 py-2 mb-3">
+                    <i class="bi bi-shield-check text-success fs-5"></i>
+                    <div class="small">
+                      <strong>Image safety:</strong> AI artwork is never silently replaced by vector drawings. Legacy mode is clearly labelled.
+                    </div>
+                  </div>
+
+                  <!-- Submit Button -->
+                  <button type="submit" class="btn btn-warning w-100 py-3 fw-bold d-flex align-items-center justify-content-center gap-2" id="generateBtn">
+                    <i class="bi bi-play-circle-fill fs-5"></i>
+                    <span>Generate Storybook Short</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- SECTION D: PREVIEW & LIVE PIPELINE TRACKER -->
+          <div class="col-lg-7 col-xl-8">
+            
+            <!-- Live Pipeline Progress Card -->
+            <div class="card studio-card shadow-sm border-0 mb-4" id="progressCard" style="display: none;">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <h6 class="fw-bold mb-0" id="progressTitle">
+                    <span class="spinner-grow spinner-grow-sm text-warning me-2" role="status"></span>
+                    Producing Cartoon Short...
+                  </h6>
+                  <span class="badge bg-warning-subtle text-warning fw-bold fs-6" id="progressPercentBadge">0%</span>
+                </div>
+
+                <!-- Main Progress Bar -->
+                <div class="progress mb-3" style="height: 10px;">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" id="mainProgressBar" role="progressbar" style="width: 0%"></div>
+                </div>
+
+                <p class="small text-body-secondary mb-3" id="stepDescription">Preparing sequential pipeline...</p>
+
+                <!-- 5 Sequential Steps Tracker -->
+                <div class="row g-2 text-center" id="stepsTracker">
+                  <div class="col" id="step_1">
+                    <div class="step-box">
+                      <div class="step-num">1</div>
+                      <div class="step-name">RAM Guard</div>
+                    </div>
+                  </div>
+                  <div class="col" id="step_2">
+                    <div class="step-box">
+                      <div class="step-num">2</div>
+                      <div class="step-name">Story & Script</div>
+                    </div>
+                  </div>
+                  <div class="col" id="step_3">
+                    <div class="step-box">
+                      <div class="step-num">3</div>
+                      <div class="step-name">Piper Voice</div>
+                    </div>
+                  </div>
+                  <div class="col" id="step_4">
+                    <div class="step-box">
+                      <div class="step-num">4</div>
+                      <div class="step-name">Scene Artwork</div>
+                    </div>
+                  </div>
+                  <div class="col" id="step_5">
+                    <div class="step-box">
+                      <div class="step-num">5</div>
+                      <div class="step-name">Master Composite</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Video Player & Results Card -->
+            <div class="card studio-card shadow-sm border-0" id="resultCard" style="display: none;">
+              <div class="card-header bg-transparent border-0 d-flex flex-wrap align-items-center justify-content-between pt-3 gap-2">
+                <div>
+                  <span class="badge bg-success mb-1"><i class="bi bi-check-circle-fill me-1"></i>QC VERIFIED</span>
+                  <h5 class="fw-bold mb-0" id="resultTitle">Cartoon Short Title</h5>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <button class="btn btn-outline-secondary fw-semibold" onclick="switchToEditorTab()">
+                    <i class="bi bi-pencil-square me-1"></i> Edit Script & Scenes
+                  </button>
+                  <a href="#" class="btn btn-success fw-bold d-flex align-items-center gap-2" id="downloadBtn" download>
+                    <i class="bi bi-download"></i> Download 9:16 MP4
+                  </a>
+                </div>
+              </div>
+
+              <div class="card-body">
+                <div class="row g-4">
+                  
+                  <!-- 9:16 Vertical Video Player with YouTube Shorts Phone Frame -->
+                  <div class="col-md-5 d-flex flex-column align-items-center">
+                    <div class="shorts-phone-frame">
+                      <video id="videoPlayer" controls playsinline loop class="w-100 h-100">
+                        <source src="" type="video/mp4" id="videoSource">
+                        Your browser does not support the video tag.
+                      </video>
+                    </div>
+
+                    <!-- Video Specs Pill Box -->
+                    <div class="mt-3 text-center">
+                      <span class="badge bg-dark border border-secondary-subtle text-secondary me-1">720x1280 (9:16)</span>
+                      <span class="badge bg-dark border border-secondary-subtle text-secondary me-1">30 FPS</span>
+                      <span class="badge bg-dark border border-secondary-subtle text-secondary" id="durationBadge">~30s</span>
+                    </div>
+                  </div>
+
+                  <!-- Scene Breakdown & Screenplay Preview -->
+                  <div class="col-md-7">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <h6 class="fw-bold mb-0"><i class="bi bi-collection-play me-2 text-warning"></i>Scene Breakdown</h6>
+                      <small class="text-body-secondary" id="charactersTag"></small>
+                    </div>
+                    <div id="scenesContainer" class="scene-list-scroll">
+                      <!-- Injected via JavaScript -->
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Empty State -->
+            <div class="card studio-card shadow-sm border-0 text-center py-5" id="emptyStateCard">
+              <div class="card-body">
+                <div class="empty-icon-circle mx-auto mb-3">
+                  <i class="bi bi-camera-reels text-warning fs-1"></i>
+                </div>
+                <h5 class="fw-bold">Studio Ready for Production</h5>
+                <p class="text-body-secondary mx-auto" style="max-width: 480px;">
+                  Enter a topic to create a narrated 9:16 storybook short. Detailed scene artwork requires a compatible, performance-tested local ComfyUI model; the legacy vector option is never presented as AI art.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TAB 2: STORY & SCENE EDITOR (SECTIONS B & C) -->
+      <div class="tab-pane fade" id="tab-editor" role="tabpanel">
+        <div class="card studio-card shadow-sm border-0">
+          <div class="card-header bg-transparent border-0 d-flex align-items-center justify-content-between pt-3">
+            <div>
+              <h5 class="fw-bold mb-0"><i class="bi bi-file-earmark-richtext text-warning me-2"></i>Story & Scene Script Editor</h5>
+              <p class="text-body-secondary small mb-0">Inspect scene-by-scene camera directions, character poses, and dialogues.</p>
+            </div>
+            <button class="btn btn-outline-warning" id="regenerateStoryBtn" onclick="triggerRegenerateStory()">
+              <i class="bi bi-arrow-repeat me-1"></i> Regenerate Story Script
+            </button>
+          </div>
+
+          <div class="card-body">
+            <div id="editorEmptyState" class="text-center py-5">
+              <i class="bi bi-journal-text text-secondary fs-1 mb-2"></i>
+              <p class="text-body-secondary">No story generated yet. Create a video first from the Create Video tab.</p>
+            </div>
+
+            <div id="editorContent" style="display: none;">
+              <!-- Character Breakdown Cards -->
+              <div class="mb-4">
+                <h6 class="fw-bold mb-3"><i class="bi bi-people-fill text-warning me-2"></i>Cast & Characters</h6>
+                <div class="row g-3" id="castContainer">
+                  <!-- Injected via JavaScript -->
+                </div>
+              </div>
+
+              <!-- Scene-by-Scene Script List -->
+              <h6 class="fw-bold mb-3"><i class="bi bi-film text-warning me-2"></i>Scene Script Timeline</h6>
+              <div id="editorScenesTimeline">
+                <!-- Injected via JavaScript -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: LOCAL IMAGE GENERATION SETTINGS -->
+      <div class="tab-pane fade" id="tab-image-settings" role="tabpanel">
+        <div class="card studio-card shadow-sm border-0">
+          <div class="card-header bg-transparent border-0 d-flex align-items-center justify-content-between pt-3">
+            <div>
+              <h5 class="fw-bold mb-0"><i class="bi bi-image text-warning me-2"></i>Local Image Generation Settings</h5>
+              <p class="text-body-secondary small mb-0">Use a locally installed ComfyUI checkpoint. No model is downloaded automatically.</p>
+            </div>
+            <button class="btn btn-sm btn-outline-secondary" id="refreshImageSettingsBtn" type="button">
+              <i class="bi bi-arrow-clockwise me-1"></i> Refresh status
+            </button>
+          </div>
+
+          <div class="card-body">
+            <div class="alert alert-secondary" id="imageSettingsAlert" role="status">Checking ComfyUI and available memory...</div>
+            <div class="row g-4">
+              <div class="col-lg-7">
+                <div class="border border-secondary-subtle rounded-3 p-3 mb-3">
+                  <h6 class="fw-bold mb-3">ComfyUI connection and model</h6>
+                  <label for="comfyUrlInput" class="form-label">Local server URL</label>
+                  <div class="input-group mb-3">
+                    <input class="form-control" id="comfyUrlInput" type="url" value="http://127.0.0.1:8188" autocomplete="url">
+                    <button class="btn btn-outline-warning" id="testComfyConnectionBtn" type="button">Test ComfyUI</button>
+                  </div>
+                  <label for="comfyCheckpointSelect" class="form-label">Installed checkpoint</label>
+                  <select class="form-select mb-2" id="comfyCheckpointSelect">
+                    <option value="">Connect to ComfyUI to list installed checkpoints</option>
+                  </select>
+                  <div class="form-text mb-3">Only checkpoints already installed in ComfyUI are listed. Test the selected model by generating a real image before enabling it.</div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button class="btn btn-warning fw-bold" id="testComfyModelBtn" type="button">
+                      <i class="bi bi-image me-1"></i> Test Model (generate image)
+                    </button>
+                    <button class="btn btn-success" id="enableCinematicBtn" type="button" disabled>
+                      <i class="bi bi-check-circle me-1"></i> Enable Cinematic Generation
+                    </button>
+                    <button class="btn btn-outline-danger" id="disableCinematicBtn" type="button">
+                      Disable
+                    </button>
+                  </div>
+                </div>
+
+                <div class="border border-secondary-subtle rounded-3 p-3">
+                  <h6 class="fw-bold mb-2">Setup guide</h6>
+                  <ol class="small text-body-secondary mb-0">
+                    <li>Install and start ComfyUI yourself; this app will not download models or start heavy inference automatically.</li>
+                    <li>Install a compatible checkpoint in ComfyUI’s <code>models/checkpoints</code> folder and restart or refresh ComfyUI.</li>
+                    <li>Keep the server on this PC at <code>http://127.0.0.1:8188</code>, then test the connection and select the installed checkpoint.</li>
+                    <li>Run the real image test. Cinematic generation stays disabled if the test fails or free RAM drops below the configured safety limit.</li>
+                  </ol>
+                  <p class="small text-warning mt-3 mb-0"><strong>Hardware note:</strong> 8 GB system RAM and integrated graphics may result in very slow or unsupported generation, particularly when ComfyUI falls back to CPU. Close other applications before testing; this app will not lower the safety threshold automatically.</p>
+                </div>
+              </div>
+
+              <div class="col-lg-5">
+                <div class="border border-secondary-subtle rounded-3 p-3 mb-3">
+                  <h6 class="fw-bold mb-3">Readiness and performance</h6>
+                  <dl class="row small mb-0">
+                    <dt class="col-6 text-body-secondary">Connection</dt><dd class="col-6" id="comfyConnectionState">Checking...</dd>
+                    <dt class="col-6 text-body-secondary">Checkpoint</dt><dd class="col-6 text-break" id="comfyModelState">Checking...</dd>
+                    <dt class="col-6 text-body-secondary">Model test</dt><dd class="col-6" id="comfyLoadState">Not tested</dd>
+                    <dt class="col-6 text-body-secondary">Available RAM</dt><dd class="col-6" id="comfyMemoryState">Checking...</dd>
+                    <dt class="col-6 text-body-secondary">Queue</dt><dd class="col-6" id="comfyQueueState">Checking...</dd>
+                  </dl>
+                  <div class="small text-body-secondary mt-3" id="comfyPerformanceResults">No successful real image test has been recorded.</div>
+                </div>
+                <div id="comfyTestImagePanel" class="border border-secondary-subtle rounded-3 p-3" hidden>
+                  <h6 class="fw-bold mb-2">Real test image</h6>
+                  <a id="comfyTestImageLink" href="#" target="_blank" rel="noopener">
+                    <img id="comfyTestImage" class="image-test-preview" alt="Generated ComfyUI test illustration">
+                  </a>
+                  <div class="small text-body-secondary mt-2" id="comfyTestImageDetails"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: PRODUCTION HISTORY (SECTION E) -->
+      <div class="tab-pane fade" id="tab-history" role="tabpanel">
+        <div class="card studio-card shadow-sm border-0">
+          <div class="card-header bg-transparent border-0 d-flex align-items-center justify-content-between pt-3">
+            <h5 class="fw-bold mb-0"><i class="bi bi-clock-history text-warning me-2"></i>Production History & Gallery</h5>
+            <button class="btn btn-sm btn-outline-secondary" onclick="loadProductionHistory()">
+              <i class="bi bi-arrow-clockwise me-1"></i> Refresh
+            </button>
+          </div>
+
+          <div class="card-body">
+            <div class="row g-4" id="historyGrid">
+              <!-- Injected via JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Studio JavaScript -->
+  <script src="/js/app.js"></script>
+</body>
+</html>

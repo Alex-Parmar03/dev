@@ -1,0 +1,267 @@
+/**
+ * TOONSHORTS STUDIO PRO - PROFESSIONAL COMMERCIAL STYLING
+ */
+
+:root {
+  --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font: 'Fredoka', cursive, sans-serif;
+  --bg-gradient: radial-gradient(circle at 10% 20%, rgba(255, 193, 7, 0.04) 0%, rgba(15, 17, 23, 1) 90%);
+  --card-bg: rgba(26, 29, 38, 0.82);
+  --border-color: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  color: #f1f5f9;
+}
+
+.brand-title {
+  font-family: var(--brand-font);
+  font-size: 1.35rem;
+  letter-spacing: 0.5px;
+}
+
+/* Logo */
+.studio-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #ffc107;
+  color: #121218;
+  border-radius: 10px;
+  font-size: 1.15rem;
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
+}
+
+/* Engine Status Pills in Navbar */
+.engine-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  transition: all 0.2s ease;
+}
+
+/* Studio Cards */
+.studio-card {
+  background: var(--card-bg) !important;
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color) !important;
+  border-radius: 18px;
+}
+
+/* Quick Topic Pills */
+.topic-tag {
+  background: rgba(255, 255, 255, 0.07);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  padding: 6px 11px;
+}
+.topic-tag:hover {
+  background: #ffc107;
+  color: #121218;
+  transform: translateY(-1px);
+}
+
+/* Nav Pills */
+.nav-pills .nav-link {
+  color: #94a3b8;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 8px 16px;
+  transition: all 0.2s ease;
+}
+.nav-pills .nav-link.active {
+  background-color: #ffc107;
+  color: #121218;
+}
+
+/* Sequential Step Tracker */
+.step-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 8px 4px;
+  transition: all 0.3s ease;
+}
+.step-box .step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.step-box .step-name {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.step-active .step-box {
+  background: rgba(255, 193, 7, 0.15);
+  border-color: #ffc107;
+  box-shadow: 0 0 12px rgba(255, 193, 7, 0.3);
+}
+.step-active .step-box .step-num {
+  background: #ffc107;
+  color: #121218;
+}
+.step-active .step-box .step-name {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.step-done .step-box {
+  background: rgba(34, 197, 94, 0.15);
+  border-color: #22c55e;
+}
+.step-done .step-box .step-num {
+  background: #22c55e;
+  color: #ffffff;
+}
+.step-done .step-box .step-name {
+  color: #22c55e;
+}
+
+/* 9:16 Vertical Smartphone Shorts Frame */
+.shorts-phone-frame {
+  width: 270px;
+  height: 480px; /* 9:16 aspect ratio */
+  background: #000;
+  border-radius: 32px;
+  border: 8px solid #2d3139;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), 0 0 25px rgba(255, 193, 7, 0.12);
+  overflow: hidden;
+  position: relative;
+}
+.shorts-phone-frame video {
+  object-fit: cover;
+}
+
+/* Scene Breakdown Scroll */
+.scene-list-scroll {
+  max-height: 480px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+.scene-card-preview {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+.scene-card-preview:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 193, 7, 0.3);
+}
+.scene-thumb-preview {
+  width: 64px;
+  height: 114px; /* 9:16 ratio */
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  flex-shrink: 0;
+}
+
+/* Cast Cards in Story Editor */
+.cast-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.cast-avatar-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 193, 7, 0.15);
+  border: 1px solid #ffc107;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* Editor Timeline Card */
+.editor-timeline-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* History Card */
+.history-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.history-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 193, 7, 0.4);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+.history-thumb-wrap {
+  width: 100%;
+  height: 240px;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.history-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-test-preview {
+  display: block;
+  width: min(100%, 300px);
+  max-height: 440px;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 10px;
+  background: #090a0d;
+}
+
+/* Empty State */
+.empty-icon-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: rgba(255, 193, 7, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

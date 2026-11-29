@@ -1,0 +1,29 @@
+{
+  "name": "zero-budget-youtube-automation-studio",
+  "version": "1.0.0",
+  "description": "Zero-budget local AI YouTube Shorts studio optimized for 8GB RAM and integrated graphics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node check-dependencies.js",
+    "test": "node tools/test-pipeline.js",
+    "test:3d": "node tools/test-3d-pipeline.js"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "keywords": [
+    "youtube-shorts",
+    "automation",
+    "ollama",
+    "piper-tts",
+    "ffmpeg",
+    "local-ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}

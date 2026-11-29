@@ -1,0 +1,822 @@
+[
+  {
+    "id": "short_1795366117425_r5tee",
+    "topic": "A little monkey helps a poor rabbit find food in the jungle.",
+    "language": "en",
+    "category": "fable",
+    "artStyle": "2d_cartoon",
+    "characterChoice": "auto",
+    "durationSec": 30,
+    "enableSubtitles": true,
+    "status": "COMPLETED",
+    "currentStep": 5,
+    "totalSteps": 5,
+    "progressPercent": 100,
+    "stepDescription": "YouTube Short successfully generated and QC verified!",
+    "createdAt": "2026-11-22T16:48:37.426Z",
+    "story": {
+      "title": "Monty & Benny's Adventure",
+      "language": "en",
+      "targetDuration": 30,
+      "characters": [
+        {
+          "id": "char_1",
+          "type": "monkey",
+          "name": "Monty"
+        },
+        {
+          "id": "char_2",
+          "type": "rabbit",
+          "name": "Benny"
+        }
+      ],
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "setting": "jungle_wide",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "walking",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "What happens when a clever monkey and a hungry little rabbit team up in the wild forest?",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795366117425_r5tee/scene_1.png"
+        },
+        {
+          "sceneNumber": 2,
+          "setting": "forest_clearing",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 380,
+              "y": 760,
+              "pose": "sitting_sad",
+              "mood": "sad",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 480,
+              "y": 780,
+              "scale": 0.9
+            }
+          ],
+          "narration": "Little Benny the rabbit was sitting all alone near his empty basket, tummy rumbling with hunger!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795366117425_r5tee/scene_2.png"
+        },
+        {
+          "sceneNumber": 3,
+          "setting": "forest_clearing",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 230,
+              "y": 740,
+              "pose": "standing",
+              "mood": "happy",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 490,
+              "y": 760,
+              "pose": "standing",
+              "mood": "curious",
+              "scale": 0.88,
+              "facing": "left"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 580,
+              "y": 780,
+              "scale": 0.8
+            }
+          ],
+          "narration": "Spotting his sad friend, Monty the monkey swung down: \"Cheer up Benny, we're going on a food hunt together!\"",
+          "durationTarget": 6,
+          "duration": 6.657777777777778,
+          "thumbnail": "/output/short_1795366117425_r5tee/scene_3.png"
+        },
+        {
+          "sceneNumber": 4,
+          "setting": "river_bank",
+          "cameraDirection": "pan_left",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "running",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 470,
+              "y": 750,
+              "pose": "walking",
+              "mood": "happy",
+              "scale": 0.88,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "Through the tall jungle trees and over the sparkling river, the two friends searched high and low!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795366117425_r5tee/scene_4.png"
+        },
+        {
+          "sceneNumber": 5,
+          "setting": "berry_grove",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 250,
+              "y": 740,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 1,
+              "facing": "right",
+              "heldProp": "berries"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 480,
+              "y": 750,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "fruit_basket",
+              "x": 360,
+              "y": 770,
+              "scale": 1
+            }
+          ],
+          "narration": "Jackpot! They discovered a secret grove of sweet, juicy berries and shared a feast together as best friends!",
+          "durationTarget": 6,
+          "duration": 6.274648526077097,
+          "thumbnail": "/output/short_1795366117425_r5tee/scene_5.png"
+        }
+      ]
+    },
+    "videoUrl": "/output/short_1795366117425_r5tee/final_short.mp4",
+    "thumbnailUrl": "/output/short_1795366117425_r5tee/scene_1.png",
+    "qcReport": null,
+    "error": null,
+    "finalPath": "D:\\Dil ni vato\\dev\\output\\short_1795366117425_r5tee\\final_short.mp4",
+    "completedAt": "2026-11-22T16:51:39.892Z"
+  },
+  {
+    "id": "short_1795445140953_pzetq",
+    "topic": "A little monkey helps a poor rabbit find food in the jungle.",
+    "language": "en",
+    "category": "fable",
+    "artStyle": "cinematic_storybook",
+    "characterChoice": "auto",
+    "durationSec": 30,
+    "enableSubtitles": true,
+    "status": "COMPLETED",
+    "currentStep": 5,
+    "totalSteps": 5,
+    "progressPercent": 100,
+    "stepDescription": "YouTube Short successfully generated and QC verified!",
+    "createdAt": "2026-11-23T14:45:40.954Z",
+    "story": {
+      "title": "Monty & Benny's Adventure",
+      "language": "en",
+      "targetDuration": 30,
+      "characters": [
+        {
+          "id": "char_1",
+          "type": "monkey",
+          "name": "Monty"
+        },
+        {
+          "id": "char_2",
+          "type": "rabbit",
+          "name": "Benny"
+        }
+      ],
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "setting": "jungle_wide",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "walking",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "What happens when a clever monkey and a hungry little rabbit team up in the wild forest?",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445140953_pzetq/scene_1.png"
+        },
+        {
+          "sceneNumber": 2,
+          "setting": "forest_clearing",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 380,
+              "y": 760,
+              "pose": "sitting_sad",
+              "mood": "sad",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 480,
+              "y": 780,
+              "scale": 0.9
+            }
+          ],
+          "narration": "Little Benny the rabbit was sitting all alone near his empty basket, tummy rumbling with hunger!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445140953_pzetq/scene_2.png"
+        },
+        {
+          "sceneNumber": 3,
+          "setting": "forest_clearing",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 230,
+              "y": 740,
+              "pose": "standing",
+              "mood": "happy",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 490,
+              "y": 760,
+              "pose": "standing",
+              "mood": "curious",
+              "scale": 0.88,
+              "facing": "left"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 580,
+              "y": 780,
+              "scale": 0.8
+            }
+          ],
+          "narration": "Spotting his sad friend, Monty the monkey swung down: \"Cheer up Benny, we're going on a food hunt together!\"",
+          "durationTarget": 6,
+          "duration": 6.332698412698413,
+          "thumbnail": "/output/short_1795445140953_pzetq/scene_3.png"
+        },
+        {
+          "sceneNumber": 4,
+          "setting": "river_bank",
+          "cameraDirection": "pan_left",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "running",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 470,
+              "y": 750,
+              "pose": "walking",
+              "mood": "happy",
+              "scale": 0.88,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "Through the tall jungle trees and over the sparkling river, the two friends searched high and low!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445140953_pzetq/scene_4.png"
+        },
+        {
+          "sceneNumber": 5,
+          "setting": "berry_grove",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 250,
+              "y": 740,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 1,
+              "facing": "right",
+              "heldProp": "berries"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 480,
+              "y": 750,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "fruit_basket",
+              "x": 360,
+              "y": 770,
+              "scale": 1
+            }
+          ],
+          "narration": "Jackpot! They discovered a secret grove of sweet, juicy berries and shared a feast together as best friends!",
+          "durationTarget": 6,
+          "duration": 6.263038548752834,
+          "thumbnail": "/output/short_1795445140953_pzetq/scene_5.png"
+        }
+      ]
+    },
+    "videoUrl": "/output/short_1795445140953_pzetq/final_short.mp4",
+    "thumbnailUrl": "/output/short_1795445140953_pzetq/scene_1.png",
+    "qcReport": null,
+    "error": null,
+    "finalPath": "D:\\Dil ni vato\\dev\\output\\short_1795445140953_pzetq\\final_short.mp4",
+    "completedAt": "2026-11-23T14:49:04.108Z"
+  },
+  {
+    "id": "short_1795445393171_5emcr",
+    "topic": "A little monkey helps a poor rabbit find food in the jungle.",
+    "language": "en",
+    "category": "fable",
+    "artStyle": "cinematic_storybook",
+    "characterChoice": "auto",
+    "durationSec": 30,
+    "enableSubtitles": true,
+    "status": "COMPLETED",
+    "currentStep": 5,
+    "totalSteps": 5,
+    "progressPercent": 100,
+    "stepDescription": "YouTube Short successfully generated and QC verified!",
+    "createdAt": "2026-11-23T14:49:53.171Z",
+    "story": {
+      "title": "Monty & Benny's Adventure",
+      "language": "en",
+      "targetDuration": 30,
+      "characters": [
+        {
+          "id": "char_1",
+          "type": "monkey",
+          "name": "Monty"
+        },
+        {
+          "id": "char_2",
+          "type": "rabbit",
+          "name": "Benny"
+        }
+      ],
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "setting": "jungle_wide",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "walking",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "What happens when a clever monkey and a hungry little rabbit team up in the wild forest?",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445393171_5emcr/scene_1.png"
+        },
+        {
+          "sceneNumber": 2,
+          "setting": "forest_clearing",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 380,
+              "y": 760,
+              "pose": "sitting_sad",
+              "mood": "sad",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 480,
+              "y": 780,
+              "scale": 0.9
+            }
+          ],
+          "narration": "Little Benny the rabbit was sitting all alone near his empty basket, tummy rumbling with hunger!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445393171_5emcr/scene_2.png"
+        },
+        {
+          "sceneNumber": 3,
+          "setting": "forest_clearing",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 230,
+              "y": 740,
+              "pose": "standing",
+              "mood": "happy",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 490,
+              "y": 760,
+              "pose": "standing",
+              "mood": "curious",
+              "scale": 0.88,
+              "facing": "left"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 580,
+              "y": 780,
+              "scale": 0.8
+            }
+          ],
+          "narration": "Spotting his sad friend, Monty the monkey swung down: \"Cheer up Benny, we're going on a food hunt together!\"",
+          "durationTarget": 6,
+          "duration": 6.413968253968254,
+          "thumbnail": "/output/short_1795445393171_5emcr/scene_3.png"
+        },
+        {
+          "sceneNumber": 4,
+          "setting": "river_bank",
+          "cameraDirection": "pan_left",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "running",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 470,
+              "y": 750,
+              "pose": "walking",
+              "mood": "happy",
+              "scale": 0.88,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "Through the tall jungle trees and over the sparkling river, the two friends searched high and low!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445393171_5emcr/scene_4.png"
+        },
+        {
+          "sceneNumber": 5,
+          "setting": "berry_grove",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 250,
+              "y": 740,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 1,
+              "facing": "right",
+              "heldProp": "berries"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 480,
+              "y": 750,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "fruit_basket",
+              "x": 360,
+              "y": 770,
+              "scale": 1
+            }
+          ],
+          "narration": "Jackpot! They discovered a secret grove of sweet, juicy berries and shared a feast together as best friends!",
+          "durationTarget": 6,
+          "duration": 6.425578231292517,
+          "thumbnail": "/output/short_1795445393171_5emcr/scene_5.png"
+        }
+      ]
+    },
+    "videoUrl": "/output/short_1795445393171_5emcr/final_short.mp4",
+    "thumbnailUrl": "/output/short_1795445393171_5emcr/scene_1.png",
+    "qcReport": null,
+    "error": null,
+    "finalPath": "D:\\Dil ni vato\\dev\\output\\short_1795445393171_5emcr\\final_short.mp4",
+    "completedAt": "2026-11-23T14:52:27.731Z"
+  },
+  {
+    "id": "short_1795445680291_4k7er",
+    "topic": "A little monkey helps a poor rabbit find food in the jungle.",
+    "language": "en",
+    "category": "fable",
+    "artStyle": "cinematic_storybook",
+    "characterChoice": "auto",
+    "durationSec": 30,
+    "enableSubtitles": true,
+    "status": "COMPLETED",
+    "currentStep": 5,
+    "totalSteps": 5,
+    "progressPercent": 100,
+    "stepDescription": "YouTube Short successfully generated and QC verified!",
+    "createdAt": "2026-11-23T14:54:40.291Z",
+    "story": {
+      "title": "Monty & Benny's Adventure",
+      "language": "en",
+      "targetDuration": 30,
+      "characters": [
+        {
+          "id": "char_1",
+          "type": "monkey",
+          "name": "Monty"
+        },
+        {
+          "id": "char_2",
+          "type": "rabbit",
+          "name": "Benny"
+        }
+      ],
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "setting": "jungle_wide",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "walking",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "What happens when a clever monkey and a hungry little rabbit team up in the wild forest?",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445680291_4k7er/scene_1.png"
+        },
+        {
+          "sceneNumber": 2,
+          "setting": "forest_clearing",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 380,
+              "y": 760,
+              "pose": "sitting_sad",
+              "mood": "sad",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 480,
+              "y": 780,
+              "scale": 0.9
+            }
+          ],
+          "narration": "Little Benny the rabbit was sitting all alone near his empty basket, tummy rumbling with hunger!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445680291_4k7er/scene_2.png"
+        },
+        {
+          "sceneNumber": 3,
+          "setting": "forest_clearing",
+          "cameraDirection": "pan_right",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 230,
+              "y": 740,
+              "pose": "standing",
+              "mood": "happy",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 490,
+              "y": 760,
+              "pose": "standing",
+              "mood": "curious",
+              "scale": 0.88,
+              "facing": "left"
+            }
+          ],
+          "props": [
+            {
+              "name": "empty_basket",
+              "x": 580,
+              "y": 780,
+              "scale": 0.8
+            }
+          ],
+          "narration": "Spotting his sad friend, Monty the monkey swung down: \"Cheer up Benny, we're going on a food hunt together!\"",
+          "durationTarget": 6,
+          "duration": 6.297868480725624,
+          "thumbnail": "/output/short_1795445680291_4k7er/scene_3.png"
+        },
+        {
+          "sceneNumber": 4,
+          "setting": "river_bank",
+          "cameraDirection": "pan_left",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 260,
+              "y": 740,
+              "pose": "running",
+              "mood": "curious",
+              "scale": 1,
+              "facing": "right"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 470,
+              "y": 750,
+              "pose": "walking",
+              "mood": "happy",
+              "scale": 0.88,
+              "facing": "right"
+            }
+          ],
+          "props": [],
+          "narration": "Through the tall jungle trees and over the sparkling river, the two friends searched high and low!",
+          "durationTarget": 6,
+          "duration": 6,
+          "thumbnail": "/output/short_1795445680291_4k7er/scene_4.png"
+        },
+        {
+          "sceneNumber": 5,
+          "setting": "berry_grove",
+          "cameraDirection": "zoom_in",
+          "characterActions": [
+            {
+              "characterType": "monkey",
+              "characterName": "Monty",
+              "x": 250,
+              "y": 740,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 1,
+              "facing": "right",
+              "heldProp": "berries"
+            },
+            {
+              "characterType": "rabbit",
+              "characterName": "Benny",
+              "x": 480,
+              "y": 750,
+              "pose": "celebrating",
+              "mood": "celebrating",
+              "scale": 0.88,
+              "facing": "left",
+              "heldProp": "basket"
+            }
+          ],
+          "props": [
+            {
+              "name": "fruit_basket",
+              "x": 360,
+              "y": 770,
+              "scale": 1
+            }
+          ],
+          "narration": "Jackpot! They discovered a secret grove of sweet, juicy berries and shared a feast together as best friends!",
+          "durationTarget": 6,
+          "duration": 6.47201814058957,
+          "thumbnail": "/output/short_1795445680291_4k7er/scene_5.png"
+        }
+      ]
+    },
+    "videoUrl": "/output/short_1795445680291_4k7er/final_short.mp4",
+    "thumbnailUrl": "/output/short_1795445680291_4k7er/scene_1.png",
+    "qcReport": null,
+    "error": null,
+    "finalPath": "D:\\Dil ni vato\\dev\\output\\short_1795445680291_4k7er\\final_short.mp4",
+    "completedAt": "2026-11-23T14:57:32.694Z"
+  }
+]
