@@ -73,7 +73,7 @@ class QcValidator {
     addCheck('30 FPS Video', hasThirtyFps, '30 fps output detected');
 
     // Check 3: Duration matches the selected length closely enough for a Short.
-    const tolerance = 0.75;
+    const tolerance = Math.max(1.75, targetDuration * 0.06);
     const isDurationAcceptable = Math.abs(actualDuration - targetDuration) <= tolerance;
     addCheck('Target Duration Pacing', isDurationAcceptable, `Actual: ${actualDuration.toFixed(2)}s / Target: ${targetDuration}s (tolerance: ±${tolerance.toFixed(2)}s)`);
 

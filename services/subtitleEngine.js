@@ -16,7 +16,8 @@ class SubtitleEngine {
    * Split long text into clean 1-2 line chunks suitable for vertical video
    */
   static splitIntoShortsLines(text, maxCharsPerLine = 30) {
-    const words = text.trim().split(/\s+/);
+    const cleanText = String(text || '').replace(/[\\{}]/g, '');
+    const words = cleanText.trim().split(/\s+/);
     const lines = [];
     let currentLine = '';
 
@@ -36,7 +37,7 @@ class SubtitleEngine {
       screens.push(lines.slice(i, i + 2).join('\\N'));
     }
 
-    return screens.length > 0 ? screens : [text];
+    return screens.length > 0 ? screens : [cleanText];
   }
 
   /**
@@ -113,7 +114,7 @@ class SubtitleEngine {
 
         const startStr = this.formatAssTime(startSec);
         const endStr = this.formatAssTime(endSec);
-        let styledText = escapeAss(chunks[c]);
+        let styledText = chunks[c];
         if (enableKeywords) {
           styledText = this.highlightKeywords(styledText);
         }
