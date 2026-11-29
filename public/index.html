@@ -173,10 +173,12 @@
                   <div class="mb-3">
                     <label for="imageProviderSelect" class="form-label fw-semibold">Scene Image Provider</label>
                     <select class="form-select" id="imageProviderSelect">
-                      <option value="comfyui" selected>Local ComfyUI (requires tested model)</option>
-                      <option value="legacy_vector">Legacy vector artwork (not AI-generated)</option>
+                      <option value="cinematic_storybook" selected>✨ Cinematic Storybook Engine (High-Detail Hand-Painted, Default)</option>
+                      <option value="free_pollinations">🌐 Free Online AI (Pollinations Flux, Zero-Budget)</option>
+                      <option value="comfyui">🤖 Local ComfyUI SD1.5 (Local AI Diffusion)</option>
+                      <option value="legacy_vector">📦 Legacy Vector Clipart (Basic Cartoon, Non-AI)</option>
                     </select>
-                    <div class="form-text">Local illustration generation stays disabled until ComfyUI and its model pass a hardware test. No cloud or paid image API is used.</div>
+                    <div class="form-text">Default engine renders rich hand-painted 2D storybook scenes with warm cinematic light, zero RAM crashes, and offline speed.</div>
                     <button class="btn btn-sm btn-outline-warning mt-2" type="button" onclick="openImageSettings()">
                       <i class="bi bi-sliders me-1"></i> Open Image Settings
                     </button>

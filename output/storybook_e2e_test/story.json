@@ -1,0 +1,297 @@
+{
+  "title": "Monty & Benny's Adventure",
+  "language": "en",
+  "targetDuration": 30,
+  "characters": [
+    {
+      "id": "char_1",
+      "type": "monkey",
+      "name": "Monty"
+    },
+    {
+      "id": "char_2",
+      "type": "rabbit",
+      "name": "Benny"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "setting": "jungle_wide",
+      "cameraDirection": "pan_right",
+      "characterActions": [
+        {
+          "characterType": "monkey",
+          "characterName": "Monty",
+          "x": 260,
+          "y": 740,
+          "pose": "walking",
+          "mood": "curious",
+          "scale": 1,
+          "facing": "right"
+        }
+      ],
+      "props": [],
+      "narration": "What happens when a clever monkey and a hungry little rabbit team up in the wild forest?",
+      "durationTarget": 6,
+      "duration": 4.762721088435375,
+      "imagePath": "D:\\Dil ni vato\\dev\\output\\storybook_e2e_test\\scene_1_art.png",
+      "imageProvider": "cinematic_storybook",
+      "imageModel": "Cinematic Storybook Studio Engine (Hand-Painted)",
+      "imageSeed": 8508,
+      "imageSha256": "e13ec6bb84aa60f5ac31a01132d747d4da77ee3743b4fdaa39879a940d570d92",
+      "imagePrompt": "cinematic storybook illustration, richly detailed hand-painted 2D storybook art, layered painterly backgrounds, expressive natural characters, warm cinematic light, atmospheric depth, nuanced colors and soft shadows Original illustration for scene 1 of \"Monty & Benny's Adventure\". Story moment: What happens when a clever monkey and a hungry little rabbit team up in the wild forest? Environment: a deep, lush jungle with dense tropical vegetation and towering trees. Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene, walking pose, curious expression, positioned right wide cinematic composition, visual emphasis on the right side Vertical 9:16 frame, cohesive hand-painted illustration, clear readable silhouettes, consistent character designs, no lettering, no captions, no watermark.",
+      "characterReferences": [
+        {
+          "id": "char_1",
+          "name": "Monty",
+          "type": "monkey",
+          "description": "Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        },
+        {
+          "id": "char_2",
+          "name": "Benny",
+          "type": "rabbit",
+          "description": "Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        }
+      ],
+      "compositionKey": "jungle_wide:pan_right:monkey-walking-260"
+    },
+    {
+      "sceneNumber": 2,
+      "setting": "forest_clearing",
+      "cameraDirection": "zoom_in",
+      "characterActions": [
+        {
+          "characterType": "rabbit",
+          "characterName": "Benny",
+          "x": 380,
+          "y": 760,
+          "pose": "sitting_sad",
+          "mood": "sad",
+          "scale": 0.88,
+          "facing": "left",
+          "heldProp": "basket"
+        }
+      ],
+      "props": [
+        {
+          "name": "empty_basket",
+          "x": 480,
+          "y": 780,
+          "scale": 0.9
+        }
+      ],
+      "narration": "Little Benny the rabbit was sitting all alone near his empty basket, tummy rumbling with hunger!",
+      "durationTarget": 6,
+      "duration": 5.238730158730159,
+      "imagePath": "D:\\Dil ni vato\\dev\\output\\storybook_e2e_test\\scene_2_art.png",
+      "imageProvider": "cinematic_storybook",
+      "imageModel": "Cinematic Storybook Studio Engine (Hand-Painted)",
+      "imageSeed": 16427,
+      "imageSha256": "24d204ae52bfb140719f3db76b14526c8a9027da788507962955e22a04f43671",
+      "imagePrompt": "cinematic storybook illustration, richly detailed hand-painted 2D storybook art, layered painterly backgrounds, expressive natural characters, warm cinematic light, atmospheric depth, nuanced colors and soft shadows Original illustration for scene 2 of \"Monty & Benny's Adventure\". Story moment: Little Benny the rabbit was sitting all alone near his empty basket, tummy rumbling with hunger! Environment: a quiet forest clearing beneath a broad old tree. Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene, sitting_sad pose, sad expression, positioned left Include these story props: empty basket. intimate medium shot with expressive faces and environmental context Vertical 9:16 frame, cohesive hand-painted illustration, clear readable silhouettes, consistent character designs, no lettering, no captions, no watermark.",
+      "characterReferences": [
+        {
+          "id": "char_1",
+          "name": "Monty",
+          "type": "monkey",
+          "description": "Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        },
+        {
+          "id": "char_2",
+          "name": "Benny",
+          "type": "rabbit",
+          "description": "Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        }
+      ],
+      "compositionKey": "forest_clearing:zoom_in:rabbit-sitting_sad-380"
+    },
+    {
+      "sceneNumber": 3,
+      "setting": "forest_clearing",
+      "cameraDirection": "pan_right",
+      "characterActions": [
+        {
+          "characterType": "monkey",
+          "characterName": "Monty",
+          "x": 230,
+          "y": 740,
+          "pose": "standing",
+          "mood": "happy",
+          "scale": 1,
+          "facing": "right"
+        },
+        {
+          "characterType": "rabbit",
+          "characterName": "Benny",
+          "x": 490,
+          "y": 760,
+          "pose": "standing",
+          "mood": "curious",
+          "scale": 0.88,
+          "facing": "left"
+        }
+      ],
+      "props": [
+        {
+          "name": "empty_basket",
+          "x": 580,
+          "y": 780,
+          "scale": 0.8
+        }
+      ],
+      "narration": "Spotting his sad friend, Monty the monkey swung down: \"Cheer up Benny, we're going on a food hunt together!\"",
+      "durationTarget": 6,
+      "duration": 6.47201814058957,
+      "imagePath": "D:\\Dil ni vato\\dev\\output\\storybook_e2e_test\\scene_3_art.png",
+      "imageProvider": "cinematic_storybook",
+      "imageModel": "Cinematic Storybook Studio Engine (Hand-Painted)",
+      "imageSeed": 24346,
+      "imageSha256": "ae02dc61daf370e20fe546e437b740b58118789683a4fa4039b3f61af761a05d",
+      "imagePrompt": "cinematic storybook illustration, richly detailed hand-painted 2D storybook art, layered painterly backgrounds, expressive natural characters, warm cinematic light, atmospheric depth, nuanced colors and soft shadows Original illustration for scene 3 of \"Monty & Benny's Adventure\". Story moment: Spotting his sad friend, Monty the monkey swung down: \"Cheer up Benny, we're going on a food hunt together!\" Environment: a quiet forest clearing beneath a broad old tree. Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene, standing pose, happy expression, positioned right. Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene, standing pose, curious expression, positioned left Include these story props: empty basket. wide cinematic composition, visual emphasis on the right side Vertical 9:16 frame, cohesive hand-painted illustration, clear readable silhouettes, consistent character designs, no lettering, no captions, no watermark.",
+      "characterReferences": [
+        {
+          "id": "char_1",
+          "name": "Monty",
+          "type": "monkey",
+          "description": "Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        },
+        {
+          "id": "char_2",
+          "name": "Benny",
+          "type": "rabbit",
+          "description": "Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        }
+      ],
+      "compositionKey": "forest_clearing:pan_right:monkey-standing-230|rabbit-standing-490"
+    },
+    {
+      "sceneNumber": 4,
+      "setting": "river_bank",
+      "cameraDirection": "pan_left",
+      "characterActions": [
+        {
+          "characterType": "monkey",
+          "characterName": "Monty",
+          "x": 260,
+          "y": 740,
+          "pose": "running",
+          "mood": "curious",
+          "scale": 1,
+          "facing": "right"
+        },
+        {
+          "characterType": "rabbit",
+          "characterName": "Benny",
+          "x": 470,
+          "y": 750,
+          "pose": "walking",
+          "mood": "happy",
+          "scale": 0.88,
+          "facing": "right"
+        }
+      ],
+      "props": [],
+      "narration": "Through the tall jungle trees and over the sparkling river, the two friends searched high and low!",
+      "durationTarget": 6,
+      "duration": 4.9484807256235825,
+      "imagePath": "D:\\Dil ni vato\\dev\\output\\storybook_e2e_test\\scene_4_art.png",
+      "imageProvider": "cinematic_storybook",
+      "imageModel": "Cinematic Storybook Studio Engine (Hand-Painted)",
+      "imageSeed": 32265,
+      "imageSha256": "ae9cd019a647bd973c73125d25e9aaecc3e71d25cd941fec408725a2cd49afa6",
+      "imagePrompt": "cinematic storybook illustration, richly detailed hand-painted 2D storybook art, layered painterly backgrounds, expressive natural characters, warm cinematic light, atmospheric depth, nuanced colors and soft shadows Original illustration for scene 4 of \"Monty & Benny's Adventure\". Story moment: Through the tall jungle trees and over the sparkling river, the two friends searched high and low! Environment: a leafy riverbank beside a gently winding, clear stream. Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene, running pose, curious expression, positioned right. Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene, walking pose, happy expression, positioned right wide cinematic composition, visual emphasis on the left side Vertical 9:16 frame, cohesive hand-painted illustration, clear readable silhouettes, consistent character designs, no lettering, no captions, no watermark.",
+      "characterReferences": [
+        {
+          "id": "char_1",
+          "name": "Monty",
+          "type": "monkey",
+          "description": "Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        },
+        {
+          "id": "char_2",
+          "name": "Benny",
+          "type": "rabbit",
+          "description": "Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        }
+      ],
+      "compositionKey": "river_bank:pan_left:monkey-running-260|rabbit-walking-470"
+    },
+    {
+      "sceneNumber": 5,
+      "setting": "berry_grove",
+      "cameraDirection": "zoom_in",
+      "characterActions": [
+        {
+          "characterType": "monkey",
+          "characterName": "Monty",
+          "x": 250,
+          "y": 740,
+          "pose": "celebrating",
+          "mood": "celebrating",
+          "scale": 1,
+          "facing": "right",
+          "heldProp": "berries"
+        },
+        {
+          "characterType": "rabbit",
+          "characterName": "Benny",
+          "x": 480,
+          "y": 750,
+          "pose": "celebrating",
+          "mood": "celebrating",
+          "scale": 0.88,
+          "facing": "left",
+          "heldProp": "basket"
+        }
+      ],
+      "props": [
+        {
+          "name": "fruit_basket",
+          "x": 360,
+          "y": 770,
+          "scale": 1
+        }
+      ],
+      "narration": "Jackpot! They discovered a secret grove of sweet, juicy berries and shared a feast together as best friends!",
+      "durationTarget": 6,
+      "duration": 6.669387755102041,
+      "imagePath": "D:\\Dil ni vato\\dev\\output\\storybook_e2e_test\\scene_5_art.png",
+      "imageProvider": "cinematic_storybook",
+      "imageModel": "Cinematic Storybook Studio Engine (Hand-Painted)",
+      "imageSeed": 40184,
+      "imageSha256": "e98e96e3978f8bd889c57ed3f0a3bf54d469c2cb121e86b45f5c7c3c562e902c",
+      "imagePrompt": "cinematic storybook illustration, richly detailed hand-painted 2D storybook art, layered painterly backgrounds, expressive natural characters, warm cinematic light, atmospheric depth, nuanced colors and soft shadows Original illustration for scene 5 of \"Monty & Benny's Adventure\". Story moment: Jackpot! They discovered a secret grove of sweet, juicy berries and shared a feast together as best friends! Environment: a sunlit grove with fruit-laden trees and colorful ripe berries. Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene, celebrating pose, celebrating expression, positioned right. Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene, celebrating pose, celebrating expression, positioned left Include these story props: fruit basket. intimate medium shot with expressive faces and environmental context Vertical 9:16 frame, cohesive hand-painted illustration, clear readable silhouettes, consistent character designs, no lettering, no captions, no watermark.",
+      "characterReferences": [
+        {
+          "id": "char_1",
+          "name": "Monty",
+          "type": "monkey",
+          "description": "Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        },
+        {
+          "id": "char_2",
+          "name": "Benny",
+          "type": "rabbit",
+          "description": "Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+        }
+      ],
+      "compositionKey": "berry_grove:zoom_in:monkey-celebrating-250|rabbit-celebrating-480"
+    }
+  ],
+  "characterBible": [
+    {
+      "id": "char_1",
+      "name": "Monty",
+      "type": "monkey",
+      "description": "Monty, small, agile monkey with warm chocolate-brown fur and a curled tail, wearing the same simple red vest; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+    },
+    {
+      "id": "char_2",
+      "name": "Benny",
+      "type": "rabbit",
+      "description": "Benny, small cream-white rabbit with long pink-lined ears and a fluffy tail, wearing the same blue scarf; keep the same face, body proportions, fur/skin colors and outfit in every scene"
+    }
+  ]
+}

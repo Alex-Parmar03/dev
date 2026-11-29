@@ -1,0 +1,32 @@
+[Script Info]
+Title: ToonShorts Studio Professional Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ShortsDefault,Arial,20,&H00FFFFFF,&H00FFFFFF,&H90000000,&H80000000,-1,0,0,0,100,100,0,0,3,6,0,2,64,64,185,1
+Style: StoryLabel,Arial,18,&H00FFFFFF,&H00FFFFFF,&H80000000,&H80000000,-1,0,0,0,100,100,0,0,3,7,0,8,48,48,50,1
+Style: TitleCard,Arial,24,&H00FFFFFF,&H00FFFFFF,&H80000000,&H80000000,-1,0,0,0,100,100,0,0,3,8,0,8,48,48,85,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.50,TitleCard,,0,0,0,,Monty & Benny's Adventure
+Dialogue: 1,0:00:00.00,0:00:02.50,StoryLabel,,0,0,0,,Monty & Benny's Adventure  ·  Scene 1
+Dialogue: 0,0:00:00.00,0:00:03.00,ShortsDefault,,0,0,0,,What happens when a {\c&H00E5FF&}clever{\c&H00FFFFFF&}\\Nmonkey and a {\c&H00E5FF&}hungry{\c&H00FFFFFF&} little
+Dialogue: 0,0:00:03.00,0:00:06.00,ShortsDefault,,0,0,0,,{\c&H00E5FF&}rabbit{\c&H00FFFFFF&} team up in the wild\\Nforest?
+Dialogue: 1,0:00:06.00,0:00:08.50,StoryLabel,,0,0,0,,Monty & Benny's Adventure  ·  Scene 2
+Dialogue: 0,0:00:06.00,0:00:09.00,ShortsDefault,,0,0,0,,Little Benny the {\c&H00E5FF&}rabbit{\c&H00FFFFFF&} was\\Nsitting all alone near his
+Dialogue: 0,0:00:09.00,0:00:12.00,ShortsDefault,,0,0,0,,empty {\c&H00E5FF&}basket{\c&H00FFFFFF&}, tummy rumbling\\Nwith hunger!
+Dialogue: 1,0:00:12.00,0:00:14.50,StoryLabel,,0,0,0,,Monty & Benny's Adventure  ·  Scene 3
+Dialogue: 0,0:00:12.00,0:00:15.23,ShortsDefault,,0,0,0,,Spotting his sad friend, Monty\\Nthe {\c&H00E5FF&}monkey{\c&H00FFFFFF&} swung down: "Cheer
+Dialogue: 0,0:00:15.23,0:00:18.47,ShortsDefault,,0,0,0,,up Benny, we're going on a\\Nfood hunt {\c&H00E5FF&}together{\c&H00FFFFFF&}!"
+Dialogue: 1,0:00:18.47,0:00:20.97,StoryLabel,,0,0,0,,Monty & Benny's Adventure  ·  Scene 4
+Dialogue: 0,0:00:18.47,0:00:21.47,ShortsDefault,,0,0,0,,Through the tall {\c&H00E5FF&}jungle{\c&H00FFFFFF&} trees\\Nand over the sparkling river,
+Dialogue: 0,0:00:21.47,0:00:24.47,ShortsDefault,,0,0,0,,the two {\c&H00E5FF&}friends{\c&H00FFFFFF&} searched high\\Nand low!
+Dialogue: 1,0:00:24.47,0:00:26.97,StoryLabel,,0,0,0,,Monty & Benny's Adventure  ·  Scene 5
+Dialogue: 0,0:00:24.47,0:00:27.80,ShortsDefault,,0,0,0,,Jackpot! They {\c&H00E5FF&}discovered{\c&H00FFFFFF&} a\\Nsecret grove of sweet, juicy
+Dialogue: 0,0:00:27.80,0:00:31.14,ShortsDefault,,0,0,0,,{\c&H00E5FF&}berries{\c&H00FFFFFF&} and {\c&H00E5FF&}shared{\c&H00FFFFFF&} a feast\\Ntogether as best {\c&H00E5FF&}friends{\c&H00FFFFFF&}!

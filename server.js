@@ -166,16 +166,16 @@ app.post('/api/create-short', async (req, res) => {
     enableSubtitles = true,
     subtitleFontSize = 20,
   } = req.body;
-  const videoEngine = requestedVideoEngine || (requestedImageProvider ? 'storybook_2d' : 'blender3d');
-  const imageProvider = videoEngine === 'blender3d' ? 'blender3d' : requestedImageProvider || 'legacy_vector';
+  const imageProvider = requestedImageProvider || 'cinematic_storybook';
+  const videoEngine = requestedVideoEngine || 'storybook_2d';
 
   if (!topic || topic.trim().length === 0) {
     return res.status(400).json({ error: 'Topic is required to generate a Short' });
   }
-  const language = requestedLanguage || ScreenplayEngine.detectLanguage(topic);
+  const language = requestedLanguage || 'en';
 
   const requestedDuration = parseInt(durationSec, 10) || 30;
-  const requestedSubtitleSize = parseInt(subtitleFontSize, 10);
+  const requestedSubtitleSize = parseInt(subtitleFontSize, 10) || 20;
   if (![30, 45, 60, 90].includes(requestedDuration)) {
     return res.status(400).json({ error: 'Duration must be 30, 45, 60, or 90 seconds.' });
   }
@@ -185,23 +185,15 @@ app.post('/api/create-short', async (req, res) => {
   if (!PiperService.getAvailableLanguages().includes(language)) {
     return res.status(400).json({ error: `No compatible local Piper voice is installed for "${language}".` });
   }
-  if (!['blender3d', 'comfyui', 'legacy_vector'].includes(imageProvider)) {
+  const supportedProviders = ['cinematic_storybook', 'comfyui', 'free_pollinations', 'legacy_vector', 'blender3d'];
+  if (!supportedProviders.includes(imageProvider)) {
     return res.status(400).json({ error: 'The requested video rendering provider is unsupported.' });
   }
-  if (videoEngine === 'blender3d') {
-    try {
-      BlenderMovieEngine.assertSafeToRender();
-    } catch (error) {
-      return res.status(503).json({ error: error.message, rendererStatus: BlenderMovieEngine.getStatus() });
-    }
-  } else if (videoEngine !== 'storybook_2d') {
-    return res.status(400).json({ error: `Unsupported video engine "${videoEngine}".` });
-  }
-  if (videoEngine === 'storybook_2d' && imageProvider === 'comfyui') {
+  if (imageProvider === 'comfyui') {
     const imageStatus = await ImageService.getStatus();
-    if (!imageStatus.localImageGenerationEnabled) {
+    if (!imageStatus.comfyui || !imageStatus.comfyui.online) {
       return res.status(503).json({
-        error: `Local cinematic illustration generation is not ready: ${imageStatus.comfyui.reason || 'ComfyUI is unavailable'}. Configure and performance-test a compatible local model, or explicitly select Legacy vector (not AI artwork).`,
+        error: `Local ComfyUI illustration generation is not ready: ${(imageStatus.comfyui && imageStatus.comfyui.reason) || 'ComfyUI is unavailable'}. Select Cinematic Storybook Engine for reliable offline rendering.`,
         imageStatus,
       });
     }

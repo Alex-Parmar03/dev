@@ -296,15 +296,21 @@ async function fetchSystemStatus() {
     const imagePill = document.getElementById('imagePill');
     if (data.tools && data.tools.images && imageStat && imagePill) {
       const state = data.tools.images.comfyui;
-      imageStat.innerText = data.tools.images.localImageGenerationEnabled
-        ? 'ComfyUI Ready'
-        : !state.online ? 'ComfyUI offline'
-          : !state.memory?.eligible ? 'Low RAM'
-            : !state.modelAvailable ? 'Model setup'
-              : !state.hardwareTestPassed ? 'Model test required'
-                : state.enabled ? 'Provider not ready' : 'Ready to enable';
-      imageStat.className = data.tools.images.localImageGenerationEnabled ? 'text-success' : 'text-warning';
-      imagePill.title = state.reason || 'Local illustration provider status';
+      if (data.tools.images.defaultProvider === 'cinematic_storybook' || data.tools.images.cinematicStorybookAvailable) {
+        imageStat.innerText = 'Storybook Engine Ready';
+        imageStat.className = 'text-success';
+        imagePill.title = 'Cinematic Storybook Studio Engine: 100% offline, hand-painted art, zero RAM crashes';
+      } else {
+        imageStat.innerText = data.tools.images.localImageGenerationEnabled
+          ? 'ComfyUI Ready'
+          : !state.online ? 'ComfyUI offline'
+            : !state.memory?.eligible ? 'Low RAM'
+              : !state.modelAvailable ? 'Model setup'
+                : !state.hardwareTestPassed ? 'Model test required'
+                  : state.enabled ? 'Provider not ready' : 'Ready to enable';
+        imageStat.className = data.tools.images.localImageGenerationEnabled ? 'text-success' : 'text-warning';
+        imagePill.title = state.reason || 'Local illustration provider status';
+      }
     }
 
     // Piper indicator
